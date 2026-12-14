@@ -1,0 +1,24 @@
+<section id="pomodoro" class="c" lang="th">
+<p class="eye">โปรเจกต์ A · ง่าย</p>
+<h2>ตัวจับเวลาโฟกัส ใน 3 รอบ</h2>
+<div class="row grow" style="gap:24px;">
+<div class="prompt grow" style="--i:0;">
+<p class="plabel">รอบ 1 · โครงหลัก</p>
+<p class="ptext" style="font-size:27px;">แก้เฉพาะ src/main.cpp ทำนาฬิกาจับเวลา Pomodoro 25 นาที ตัวเลขนับถอยหลังขนาดใหญ่กลางจอ พื้นหลังสีครีม ตัวเลขสีน้ำตาลเข้ม มีปุ่มสัมผัส 2 ปุ่มด้านล่าง: Start/Pause และ Reset แล้วอัปโหลดลงบอร์ด</p>
+</div>
+<div class="prompt grow">
+<p class="plabel">รอบ 2 · ลูกเล่น</p>
+<p class="ptext" style="font-size:27px;">พอครบเวลา ให้พื้นหลังกะพริบเป็นสีเขียว 3 ครั้ง ไฟ LED หลังบอร์ดเป็นสีเขียว แล้วเข้าโหมดพัก 5 นาทีเองอัตโนมัติ ระหว่างพักให้ตัวเลขเป็นสีเขียว</p>
+</div>
+<div class="prompt grow">
+<p class="plabel">รอบ 3 · ตัวท็อป</p>
+<p class="ptext" style="font-size:27px;">เพิ่มวงแหวนความคืบหน้า รอบตัวเลข และนับว่าวันนี้ทำครบไปกี่รอบ แสดงเป็นจุดเล็กๆ มุมขวาบน</p>
+</div>
+</div>
+<div class="card y" style="--i:1; flex:none; margin-top:28px; padding:22px 32px; flex-direction:row; gap:20px; align-items:center;">
+<x-icon name="Lightbulb" class="ic" style="flex:none; margin:0;"></x-icon>
+<p class="t" style="color:#4A3A2E;">ทดสอบเร็ว: บอก AI ว่า “ช่วยตั้งเวลาเป็น 1 นาทีชั่วคราว เพื่อทดสอบ” ไม่ต้องรอ 25 นาที</p>
+</div>
+<p class="foot">ทำทีละรอบ ได้ผลแล้วค่อยไปรอบถัดไป · ข้อความบนจอใช้ภาษาอังกฤษ</p>
+<aside>ไฟ LED บนบอร์ดเป็นแบบ active-low คือสั่ง LOW แล้วติด ถ้าสีกลับด้านให้บอก AI ได้เลย</aside>
+</section>

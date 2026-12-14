@@ -1,0 +1,30 @@
+<section id="weather" class="c" lang="th">
+<p class="eye">โปรเจกต์ C · ท้าทาย</p>
+<h2>ป้ายรายงานสภาพอากาศ ใน 3 รอบ</h2>
+<div class="row grow" style="gap:24px;">
+<div class="prompt grow">
+<p class="plabel">รอบ 1 · ต่อ Wi-Fi</p>
+<p class="ptext" style="font-size:27px;">ก๊อป include/secrets.example.h เป็น include/secrets.h ไว้เก็บชื่อและรหัส Wi-Fi (ฉันจะกรอกเอง) เช็กว่าอยู่ใน .gitignore แล้วแก้ src/main.cpp ให้ต่อ Wi-Fi และโชว์คำว่า Connected! พร้อมเลข IP บนจอ</p>
+</div>
+<div class="prompt grow">
+<p class="plabel">รอบ 2 · ดึงข้อมูล</p>
+<p class="ptext" style="font-size:27px;">ดึงอุณหภูมิและสภาพอากาศ กรุงเทพฯ (13.75, 100.50) จาก Open-Meteo ซึ่งไม่ต้องใช้ API key ทุก 15 นาที โชว์อุณหภูมิตัวใหญ่ กับไอคอนง่ายๆ ที่วาดด้วยรูปทรง เช่น พระอาทิตย์ เมฆ ฝน</p>
+</div>
+<div class="prompt grow">
+<p class="plabel">รอบ 3 · ตัวท็อป</p>
+<p class="ptext" style="font-size:27px;">เพิ่มนาฬิกาจากอินเทอร์เน็ต (NTP เวลาประเทศไทย) ที่มุมบน และแตะจอเพื่อสลับไปหน้าพยากรณ์ 3 วันข้างหน้า</p>
+</div>
+</div>
+<div class="row" style="margin-top:28px; gap:24px;">
+<div class="card r" style="--i:0; padding:22px 30px; flex-direction:row; gap:18px; align-items:center;">
+<x-icon name="Key" class="ic" style="flex:none; margin:0;"></x-icon>
+<p class="s" style="color:#4A3A2E;">กรอกชื่อและรหัส Wi-Fi ในไฟล์ secrets.h ด้วยตัวเอง ไม่พิมพ์รหัสลงในแชต AI</p>
+</div>
+<div class="card y" style="--i:1; padding:22px 30px; flex-direction:row; gap:18px; align-items:center;">
+<x-icon name="Globe" class="ic" style="flex:none; margin:0;"></x-icon>
+<p class="s" style="color:#4A3A2E;">ต่อไม่ติด? เช็กว่าเป็น Wi-Fi 2.4 GHz · หรือลองเปิด Hotspot จากมือถือ</p>
+</div>
+</div>
+<p class="foot">เปลี่ยนเมืองได้ แค่บอก AI ชื่อเมือง เช่น “เปลี่ยนเป็นเชียงใหม่”</p>
+<aside>Wi-Fi ในห้องอบรมหลายแห่งมีหน้าล็อกอิน ESP32 ต่อแบบนั้นไม่ได้ ควรเตรียม Hotspot มือถือไว้สำรอง</aside>
+</section>

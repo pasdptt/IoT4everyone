@@ -1,0 +1,13 @@
+<section id="fix-upload" class="c" lang="th">
+<p class="eye">12 · แก้ปัญหาเฉพาะหน้า</p>
+<h2>อัปโหลดไม่ผ่าน: 4 อาการที่เจอบ่อย</h2>
+<table class="tbl" style="font-size:26px;">
+<tr><th style="width:28%;">อาการ</th><th style="width:30%;">สาเหตุที่พบบ่อย</th><th style="width:42%;">วิธีแก้</th></tr>
+<tr><td><b>หาพอร์ตไม่เจอ</b> AI บอกว่าไม่พบบอร์ด</td><td>สายชาร์จอย่างเดียว หรือยังไม่มีไดรเวอร์</td><td>เปลี่ยนสาย · เปลี่ยนช่อง USB · Windows ลงไดรเวอร์ CH340</td></tr>
+<tr><td><b>ขึ้นว่า</b> Failed to connect to ESP32</td><td>บอร์ดไม่ยอมเข้าโหมดรับโค้ด</td><td>กดปุ่ม BOOT ค้างไว้ ตอนขึ้น Connecting… แล้วปล่อยเมื่อเริ่มอัปโหลด</td></tr>
+<tr><td><b>พอร์ตไม่ว่าง</b> port busy / access denied</td><td>มีหน้าต่างอื่นเปิดพอร์ตค้างไว้ เช่น Serial Monitor</td><td>ปิดหน้าต่าง Serial Monitor หรือโปรแกรมอื่นที่ใช้บอร์ด แล้วลองใหม่</td></tr>
+<tr><td><b>AI หาคำสั่ง</b> pio ไม่เจอ</td><td>PlatformIO ติดตั้งมากับส่วนเสริม เลยไม่อยู่ใน PATH</td><td>บอก AI ว่า “ใช้ pio ที่ติดมากับส่วนเสริม PlatformIO ในโฟลเดอร์ .platformio”</td></tr>
+</table>
+<p class="foot">Vibe Coding บอร์ด CYD</p>
+<aside>อาการที่สองเจอบ่อยมากกับบอร์ดราคาประหยัด สาธิตการกดปุ่ม BOOT ให้ดูหนึ่งครั้ง</aside>
+</section>

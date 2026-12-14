@@ -1,0 +1,31 @@
+<section id="plug" class="c" lang="th">
+<p class="eye">05 · เสียบบอร์ด</p>
+<h2>เสียบสาย แล้วเช็กว่าคอม “เห็น” บอร์ด</h2>
+<div class="row grow">
+<div class="card" style="--i:0;">
+<p class="num">1</p>
+<h3>เสียบสาย USB</h3>
+<p class="t">จอควรสว่างขึ้น บางบอร์ดจะมีโปรแกรมตัวอย่างจากโรงงานโชว์อยู่</p>
+<p class="s" style="margin-top:auto; padding-top:20px;">จอไม่ติดเลย? ลองสายเส้นอื่น หรือช่อง USB อื่นของเครื่อง</p>
+</div>
+<div class="card" style="--i:1; gap:12px;">
+<p class="num">2</p>
+<h3>หาพอร์ตของบอร์ด</h3>
+<p class="s"><b>Windows:</b> คลิกขวาปุ่ม Start → Device Manager → Ports (COM &amp; LPT) ควรเห็นบรรทัด</p>
+<p class="cmd" lang="en">USB-SERIAL CH340 (COM3)</p>
+<p class="s"><b>Mac:</b> ใน Terminal พิมพ์ <b>ls /dev/cu.*</b> ควรเห็นชื่อที่มีคำว่า</p>
+<p class="cmd" lang="en">usbserial หรือ wchusbserial</p>
+</div>
+<div class="card y" style="--i:2;">
+<p class="num dk">3</p>
+<h3>หรือ… ให้ AI เช็กให้</h3>
+<div class="prompt" style="margin-top:8px;">
+<p class="plabel">พิมพ์ให้ AI</p>
+<p class="ptext" style="font-size:28px;">ช่วยเช็กว่าคอมเครื่องนี้ เห็นบอร์ด ESP32 ที่เสียบ USB อยู่ไหม และอยู่พอร์ตไหน</p>
+</div>
+<p class="s" style="margin-top:auto; padding-top:20px;">เลข COM หรือชื่อพอร์ต ของแต่ละเครื่องไม่เหมือนกัน ไม่ต้องตกใจ</p>
+</div>
+</div>
+<p class="foot">Vibe Coding บอร์ด CYD</p>
+<aside>เดินดูทีละโต๊ะ คนที่ไม่เห็นพอร์ต เกือบทุกครั้งคือสายชาร์จอย่างเดียว หรือ Windows ยังไม่มีไดรเวอร์ CH340</aside>
+</section>
