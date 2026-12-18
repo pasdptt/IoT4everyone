@@ -51,17 +51,19 @@ cyd-starter/
 
 ## 9 ประโยคคู่ใจ
 
-| ใช้ตอน | พิมพ์ให้ AI |
-|---|---|
-| เริ่มงาน | อธิบายโปรเจกต์นี้ให้ฟัง แบบคนไม่เขียนโค้ด |
-| งานใหญ่ | ช่วยวางแผนเป็นข้อๆ ให้ดูก่อน ยังไม่ต้องลงมือ |
-| กันจอดำ | แก้เฉพาะ src/main.cpp ห้ามแตะ platformio.ini |
-| ส่งลงบอร์ด | คอมไพล์และอัปโหลดลงบอร์ดให้หน่อย |
-| เจอ Error | ช่วยแก้ Error นี้ โดยไม่ลบหน้าจอเดิม: [วาง Error] |
-| ปรับหน้าตา | ตอนนี้จอเป็นแบบนี้ [แนบรูป] อยากให้ … |
-| เซฟ | ช่วย git commit เก็บเวอร์ชันนี้ ชื่อว่า … |
-| ย้อนกลับ | ย้อนกลับไป commit ล่าสุด แล้วอัปโหลดใหม่ |
-| จดไว้ | เขียน README.md ภาษาไทย สรุปโปรเจกต์นี้ |
+พิมพ์ภาษาอังกฤษมักใช้ token น้อยกว่า ช่วยประหยัดโควตา ส่วน AI ยังสรุปผลเป็นภาษาไทยให้ตามกฎใน `CLAUDE.md` / `AGENTS.md`
+
+| ใช้ตอน | ภาษาไทย | English |
+|---|---|---|
+| เริ่มงาน | อธิบายโปรเจกต์นี้ให้ฟัง แบบคนไม่เขียนโค้ด | Explain this project simply, for a non-coder. |
+| งานใหญ่ | ช่วยวางแผนเป็นข้อๆ ให้ดูก่อน ยังไม่ต้องลงมือ | Show me a step-by-step plan first. Don't change anything yet. |
+| กันจอดำ | แก้เฉพาะ src/main.cpp ห้ามแตะ platformio.ini | Only edit src/main.cpp. Don't touch platformio.ini. |
+| ส่งลงบอร์ด | คอมไพล์และอัปโหลดลงบอร์ดให้หน่อย | Compile and upload to the board. |
+| เจอ Error | ช่วยแก้ Error นี้ โดยไม่ลบหน้าจอเดิม: [วาง Error] | Fix this error, keep the current screen: [paste error] |
+| ปรับหน้าตา | ตอนนี้จอเป็นแบบนี้ [แนบรูป] อยากให้ … | The screen looks like this [attach photo]. I want … |
+| เซฟ | ช่วย git commit เก็บเวอร์ชันนี้ ชื่อว่า … | Git commit this version as "…" |
+| ย้อนกลับ | ย้อนกลับไป commit ล่าสุด แล้วอัปโหลดใหม่ | Revert to the last commit and upload again. |
+| จดไว้ | เขียน README.md ภาษาไทย สรุปโปรเจกต์นี้ | Write a README.md in Thai summarizing this project. |
 
 ## แก้ปัญหาที่เจอบ่อย
 
