@@ -9,8 +9,13 @@
 deck/
 ├── deck.json      ลำดับสไลด์ หมวด และฟอนต์ (Mitr, Sarabun, JetBrains Mono)
 ├── deck.css       สไตล์ที่ทุกสไลด์ใช้ร่วมกัน
-└── slides/        สไลด์ละไฟล์ ชื่อไฟล์ = id ของสไลด์ (ลำดับดูใน deck.json → order)
+├── slides/        สไลด์ละไฟล์ ชื่อไฟล์ = id ของสไลด์ (ลำดับดูใน deck.json → order)
+└── images/        สำเนารูปที่ใช้ในสไลด์
 ```
+
+| รูป | ใช้ในสไลด์ | ในสไลด์อ้างเป็น | ที่มา |
+|---|---|---|---|
+| `images/cyd-back.png` | `board` (หน้า 5) | `/_blob/0f61d0a044a0914299eabeb4e3b30858` | RandomNerdTutorials.com |
 
 แต่ละไฟล์ใน `slides/` มีโน้ตผู้บรรยายอยู่ในแท็ก `<aside>` ท้ายไฟล์
 
