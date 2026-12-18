@@ -12,6 +12,7 @@ cyd-starter/
 │   └── main.cpp             สนามเด็กเล่น — ไฟล์เดียวที่ให้ AI แก้
 ├── include/
 │   └── secrets.example.h    ตัวอย่างไฟล์รหัส Wi-Fi (ก๊อปเป็น secrets.h)
+├── preview/                 (AI สร้างให้) แบบร่างหน้าจอ เปิดดูในเบราว์เซอร์
 ├── CLAUDE.md / AGENTS.md    กฎที่ AI อ่านทุกครั้งก่อนลงมือ
 └── README.md                ไฟล์นี้
 ```
